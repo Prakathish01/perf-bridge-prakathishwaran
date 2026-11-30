@@ -1,0 +1,26 @@
+# Course Specific Ignores
+results/
+*.jtl
+*.log
+bin/
+obj/
+.lighthouseci/
+lighthouse/runs/
+logs/
+
+# Third-party cloned apps
+apps/eShopOnWeb/
+apps/aspnetcore-realworld-example-app/
+apps/DiagnosticScenarios/
+
+# Course Reference Notes (local tracking)
+course_details.md
+week0_master_context.md
+
+# Environment and User Secrets
+*.user
+*.suo
+.vs/
+.vscode/
+appsettings.Production.json
+appsettings.Development.json
