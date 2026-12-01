@@ -5,14 +5,16 @@ Verified all required tools and runtime environments for the course.
 ## Installed Versions
 
 - **Java:** OpenJDK 27 (JDK 27.0.1.1) located at `C:\Program Files\Java\jdk-27.0.1.1`
-- **.NET SDK:** .NET 8 SDK (8.0.424) verified via `dotnet --list-sdks`
-- **Git:** 2.56.0.windows.2
-- **Python:** 3.14.10 with `pandas` (3.1.1), `matplotlib` (3.11.2), and `openpyxl` (3.1.5)
-- **Node.js:** v24.20.0
-- **Lighthouse CLI:** 13.6.0 installed globally via npm
+- **JMeter:** Apache JMeter 5.6.3 extracted at `C:\Users\prakathishwaran.mani\Downloads\apache-jmeter-5.6.3` (no spaces) with Plugins Manager placed in `lib\ext`
+- **.NET SDK:** .NET 8 SDK (8.0.424) verified via `dotnet --list-sdks` (alongside 9.0.317 and 10.0.400)
+- **SSMS:** SQL Server Management Studio 22.9.2 connected to local SQL Server 2022 (`PSITOSL081`)
+- **VS Code & C# Extension:** Visual Studio Code `1.148.0` with `ms-dotnettools.csharp` and `ms-dotnettools.csdevkit`
+- **Git:** `2.56.0.windows.2`
+- **Python:** `3.14.10` with `pandas` (`3.1.1`), `matplotlib` (`3.11.2`), and `openpyxl` (`3.1.5`)
+- **Google Chrome:** `158.0.8127.89`
+- **Node.js:** `v24.20.0`
+- **Lighthouse CLI:** `13.6.0` installed globally via npm
 - **HTTPS Certificates:** Configured and trusted via `dotnet dev-certs https --trust`
-- **JMeter:** Apache JMeter 5.6.3 extracted at `C:\tools\apache-jmeter-5.6.3` with Plugins Manager placed in `lib/ext`
-- **SQL Server:** SQL Server 2022 instance `PSITOSL081` connected in SSMS with Windows Authentication
 
 ## Verification Screenshots
 

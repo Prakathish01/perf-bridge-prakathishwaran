@@ -13,9 +13,15 @@ apps/eShopOnWeb/
 apps/aspnetcore-realworld-example-app/
 apps/DiagnosticScenarios/
 
-# Course Reference Notes (local tracking)
+# Course Reference & Study Notes (local only - never push)
 course_details.md
 week0_master_context.md
+week1_study_guide.md
+study_day01.md
+study_day02.md
+study_day03.md
+study_day04.md
+study_day05.md
 
 # Environment and User Secrets
 *.user
