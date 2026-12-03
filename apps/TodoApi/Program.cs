@@ -1,9 +1,22 @@
+using System.Threading.RateLimiting;
+using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddDbContext<TodoDb>(opt => opt.UseInMemoryDatabase("TodoList"));
+builder.Services.AddRateLimiter(options =>
+{
+    options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
+    options.AddFixedWindowLimiter("fixed", opt =>
+    {
+        opt.PermitLimit = 10;
+        opt.Window = TimeSpan.FromSeconds(10);
+        opt.QueueProcessingOrder = QueueProcessingOrder.OldestFirst;
+        opt.QueueLimit = 0;
+    });
+});
 
 
 // Swagger / OpenAPI documentation
@@ -17,6 +30,7 @@ app.UseSwagger();
 app.UseSwaggerUI();
 
 app.UseHttpsRedirection();
+app.UseRateLimiter();
 
 // --- Todo CRUD Endpoints ---
 var todoItems = app.MapGroup("/todoitems");
@@ -92,6 +106,11 @@ lab.MapPost("/echo", async (HttpRequest request) =>
     var body = await reader.ReadToEndAsync();
     return Results.Text(body, request.ContentType ?? "text/plain");
 });
+
+// 5. /lab/ratelimit - D4.6 ASP.NET Core fixed-window limiter (10 requests / 10s -> 429)
+lab.MapGet("/ratelimit", () =>
+    Results.Ok(new { status = "allowed", timestamp = DateTimeOffset.UtcNow }))
+    .RequireRateLimiting("fixed");
 
 app.Run();
 
