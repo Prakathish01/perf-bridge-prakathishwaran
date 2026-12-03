@@ -9,7 +9,7 @@
 - **D4.4 Groovy JSR223 Lab** (`scripts/day04-groovy-lab.jmx`): Tested `JSR223 PreProcessor` (building JSON into `${articleBody}`), `JSR223 PostProcessor` (`JsonSlurper` parsing `slug` and `returnedTitle`), and `JSR223 Assertion` (comparing `sentTitle` vs. `returnedTitle`) with `cacheKey = true` against `Conduit` for `5` threads x `5` loops.
 - **D4.5 eShopOnWeb 70/30 Journey** (`scripts/day04-eshop-journey.jmx`): Modeled `70%` Browse Only (`TX_01_Browse_Home`, `TX_02_Browse_FilterCatalog`) vs. `30%` Buy (`TX_03_Buy_HomeAndLogin` through `TX_06_Buy_Logout`) using `Throughput Controller`s, `TX_NN_` transactions, assertions on every sampler, and `2-5s` `Uniform Random Timer` across `100` iterations (`10` users x `10` loops).
 - **D4.6 Error Handling & Rate Limiting** (`apps/TodoApi/Program.cs`, `notes/day04-errors.md`): Tested `/lab/status/500` with `Result Status Action Handler` (`Start Next Thread Loop`), `/lab/delay/3000` with `1500 ms` timeout, and added ASP.NET Core fixed-window rate limiting (`10` req / `10s` -> `429`) hit with a `20`-thread burst.
-- **D4.7 Modular Suite & Properties** (`scripts/suite/eshop-suite.jmx`, `scripts/env-local.properties`): Refactored `TF_Login`, `TF_Browse`, and `TF_Buy` into `Test Fragment`s invoked by `Module Controller`s and executed with `-q scripts/env-local.properties`.
+- **D4.7 Modular Suite & Properties** (`scripts/suite/eshop-suite.jmx`, `scripts/env-local.properties`): Refactored `TF_Login`, `TF_Browse`, and `TF_Buy` into `Test Fragment`s invoked by `Module Controller`s, executed with `-q scripts/env-local.properties`, and merged via PR #1 (`https://github.com/Prakathish01/perf-bridge-prakathishwaran/pull/1`).
 
 ## 2. Key numbers
 
@@ -39,9 +39,9 @@
 
 ## 5. Open questions
 
-- `D4.7` PR merge step: `gh` CLI is not installed on this machine, so pushing the `feat/day04-modular-suite` branch and clicking Create/Merge Pull Request will be done on GitHub web UI once changes are reviewed and pushed.
+- None for Day 4. All `D4.0` through `D4.8` deliverables and PR #1 (`https://github.com/Prakathish01/perf-bridge-prakathishwaran/pull/1`) are complete and merged to `main`.
 
 ## 6. My self-check today
 
 - Answered all Day 4 closed-notes self-check questions in `notes/day04-selfcheck.md` (`D4.0` build order, `200 OK` failure example, throughput timer behavior under slowness, `Generate parent sample`, Groovy vs. BeanShell, 70/30 journey isolation, `429` vs. `500` triage, and single-file module maintenance).
-- Verified all `D4.0`–`D4.7` scripts via JMeter CLI (`0%` errors on all functional/load runs, expected failures verified in `D4.1` and `D4.6`).
+- Verified all `D4.0`–`D4.7` scripts via JMeter CLI (`0%` errors on all functional/load runs, expected failures verified in `D4.1` and `D4.6`) and merged `feat/modular-suite` via PR #1 (`f352f80`).
