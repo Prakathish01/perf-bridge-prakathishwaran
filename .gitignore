@@ -30,3 +30,7 @@ study_day05.md
 .vscode/
 appsettings.Production.json
 appsettings.Development.json
+
+# Moodle Submission Sheets (local only - never push)
+*.xlsx
+~$*.xlsx

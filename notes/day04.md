@@ -45,3 +45,14 @@
 
 - Answered all Day 4 closed-notes self-check questions in `notes/day04-selfcheck.md` (`D4.0` build order, `200 OK` failure example, throughput timer behavior under slowness, `Generate parent sample`, Groovy vs. BeanShell, 70/30 journey isolation, `429` vs. `500` triage, and single-file module maintenance).
 - Verified all `D4.0`–`D4.7` scripts via JMeter CLI (`0%` errors on all functional/load runs, expected failures verified in `D4.1` and `D4.6`) and merged `feat/modular-suite` via PR #1 (`f352f80`).
+
+## Verification Screenshots
+
+### D4.1 Assertions Lab (`6` Pass + `6` Intentional Failures Including `200 OK`)
+![Day 04 Assertions Lab Aggregate Report](./day04-assertions.jpg)
+
+### D4.5 eShopOnWeb 70/30 Journey (`100` Iterations, `0.00%` Error)
+*Note: The main `70/30` transactions (`TX_01`/`TX_02` = `70`, `TX_03`–`TX_06` = `30`) total `260` transaction rows (`630` non-redirect rows), while loading the `.jtl` file into Aggregate Report lists `890` total rows (`0.00%` error, `85 ms` p95) because nested child samplers and HTTP `302` redirect sub-samples (`-0`, `-1`) are displayed alongside parent `TX_` rows.*
+
+![Day 04 eShop 70/30 Journey Aggregate Report](./day04-eshop-journey.jpg)
+

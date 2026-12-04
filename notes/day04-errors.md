@@ -11,6 +11,7 @@ Notes and live test measurements for handling server errors (`500`), timeouts (`
 
 ### B. Client Timeout & Latency SLA Failure (`/lab/delay/3000`)
 - **Configuration:** `HTTP Request Defaults` with `response_timeout = 1500 ms` + `Duration Assertion <= 2000 ms` calling `GET /lab/delay/3000`.
+
 - **Observed:** JMeter aborted waiting at **`1,503 ms`** with `Non HTTP response code: java.net.SocketTimeoutException` (`Read timed out`, `success = false`).
 - **Why this matters:** Never leave JMeter's `Response Timeout` blank in real load tests—otherwise hanging backend threads freeze virtual users indefinitely until the test plan stalls. Setting bounded connect (`2–5 s`) and response timeouts (`10–15 s`) turns stuck connections into visible timeout errors, while `Duration Assertion` enforces tighter business SLAs (for example `<= 2000 ms`) even when the HTTP socket succeeds.
 
