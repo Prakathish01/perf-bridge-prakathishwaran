@@ -15,6 +15,7 @@ apps/DiagnosticScenarios/
 
 # Course Reference & Study Notes (local only - never push)
 course_details.md
+week2_course_details.md
 week0_master_context.md
 week1_study_guide.md
 study_day01.md
@@ -31,6 +32,8 @@ study_day05.md
 appsettings.Production.json
 appsettings.Development.json
 
-# Moodle Submission Sheets (local only - never push)
+# Moodle Submission Sheets & Walkthrough Docs (local only - never push)
 *.xlsx
 ~$*.xlsx
+*.docx
+~$*.docx
