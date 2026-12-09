@@ -1,0 +1,4 @@
+high CPU | jmeter -n -t scripts/diag.jmx -Jpath=/api/diagscenario/highcpu/2000 -Jusers=15 -Jrampup=5 -Jduration=45 -JthinkMs=10 -l results/blind.jtl
+memory leak | jmeter -n -t scripts/diag.jmx -Jpath=/api/diagscenario/memleak/256 -Jusers=10 -Jrampup=5 -Jduration=45 -JthinkMs=150 -l results/blind.jtl
+thread-pool starvation | jmeter -n -t scripts/diag.jmx -Jpath=/api/diagscenario/taskwait -Jusers=150 -Jrampup=1 -Jduration=45 -JthinkMs=0 -JtimeoutMs=20000 -l results/blind.jtl
+healthy async | jmeter -n -t scripts/diag.jmx -Jpath=/api/diagscenario/taskasyncwait -Jusers=80 -Jrampup=5 -Jduration=45 -JthinkMs=0 -l results/blind.jtl

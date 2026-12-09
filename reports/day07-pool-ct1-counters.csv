@@ -1,0 +1,1726 @@
+Timestamp,Provider,Counter Name,Counter Type,Mean/Increment
+12/09/2026 12:13:25,System.Runtime,CPU Usage (%),Metric,0
+12/09/2026 12:13:25,System.Runtime,Working Set (MB),Metric,160.468992
+12/09/2026 12:13:25,System.Runtime,GC Heap Size (MB),Metric,19.386904
+12/09/2026 12:13:25,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:25,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:25,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:25,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:25,System.Runtime,ThreadPool Thread Count,Metric,5
+12/09/2026 12:13:25,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:25,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:25,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,2
+12/09/2026 12:13:25,System.Runtime,Allocation Rate (B / 1 sec),Rate,1364264
+12/09/2026 12:13:25,System.Runtime,Number of Active Timers,Metric,6
+12/09/2026 12:13:25,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:25,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:25,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:25,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:25,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:25,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:25,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:25,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:25,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:25,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:25,System.Runtime,Number of Assemblies Loaded,Metric,210
+12/09/2026 12:13:25,System.Runtime,IL Bytes Jitted (B),Metric,1267108
+12/09/2026 12:13:25,System.Runtime,Number of Methods Jitted,Metric,17337
+12/09/2026 12:13:25,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,604.6508999999996
+12/09/2026 12:13:26,System.Runtime,CPU Usage (%),Metric,0.5656108597285068
+12/09/2026 12:13:26,System.Runtime,Working Set (MB),Metric,160.780288
+12/09/2026 12:13:26,System.Runtime,GC Heap Size (MB),Metric,19.411576
+12/09/2026 12:13:26,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:26,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:26,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:26,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:26,System.Runtime,ThreadPool Thread Count,Metric,5
+12/09/2026 12:13:26,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:26,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:26,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:26,System.Runtime,Allocation Rate (B / 1 sec),Rate,8200
+12/09/2026 12:13:26,System.Runtime,Number of Active Timers,Metric,6
+12/09/2026 12:13:26,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:26,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:26,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:26,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:26,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:26,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:26,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:26,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:26,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:26,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:26,System.Runtime,Number of Assemblies Loaded,Metric,210
+12/09/2026 12:13:26,System.Runtime,IL Bytes Jitted (B),Metric,1279632
+12/09/2026 12:13:26,System.Runtime,Number of Methods Jitted,Metric,17469
+12/09/2026 12:13:26,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,89.71370000000024
+12/09/2026 12:13:27,System.Runtime,CPU Usage (%),Metric,0.22002200220022003
+12/09/2026 12:13:27,System.Runtime,Working Set (MB),Metric,160.845824
+12/09/2026 12:13:27,System.Runtime,GC Heap Size (MB),Metric,19.4198
+12/09/2026 12:13:27,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:27,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:27,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:27,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:27,System.Runtime,ThreadPool Thread Count,Metric,5
+12/09/2026 12:13:27,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:27,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:27,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:27,System.Runtime,Allocation Rate (B / 1 sec),Rate,8200
+12/09/2026 12:13:27,System.Runtime,Number of Active Timers,Metric,6
+12/09/2026 12:13:27,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:27,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:27,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:27,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:27,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:27,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:27,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:27,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:27,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:27,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:27,System.Runtime,Number of Assemblies Loaded,Metric,210
+12/09/2026 12:13:27,System.Runtime,IL Bytes Jitted (B),Metric,1284477
+12/09/2026 12:13:27,System.Runtime,Number of Methods Jitted,Metric,17513
+12/09/2026 12:13:27,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,33.07789999999977
+12/09/2026 12:13:28,System.Runtime,CPU Usage (%),Metric,0.22675736961451248
+12/09/2026 12:13:28,System.Runtime,Working Set (MB),Metric,161.026048
+12/09/2026 12:13:28,System.Runtime,GC Heap Size (MB),Metric,19.44444
+12/09/2026 12:13:28,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:28,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:28,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:28,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:28,System.Runtime,ThreadPool Thread Count,Metric,5
+12/09/2026 12:13:28,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:28,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:28,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,2
+12/09/2026 12:13:28,System.Runtime,Allocation Rate (B / 1 sec),Rate,24592
+12/09/2026 12:13:28,System.Runtime,Number of Active Timers,Metric,8
+12/09/2026 12:13:28,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:28,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:28,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:28,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:28,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:28,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:28,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:28,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:28,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:28,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:28,System.Runtime,Number of Assemblies Loaded,Metric,210
+12/09/2026 12:13:28,System.Runtime,IL Bytes Jitted (B),Metric,1291854
+12/09/2026 12:13:28,System.Runtime,Number of Methods Jitted,Metric,17615
+12/09/2026 12:13:28,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,34.508000000000266
+12/09/2026 12:13:29,System.Runtime,CPU Usage (%),Metric,0
+12/09/2026 12:13:29,System.Runtime,Working Set (MB),Metric,161.046528
+12/09/2026 12:13:29,System.Runtime,GC Heap Size (MB),Metric,19.452536
+12/09/2026 12:13:29,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:29,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:29,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:29,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:29,System.Runtime,ThreadPool Thread Count,Metric,5
+12/09/2026 12:13:29,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:29,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:29,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:29,System.Runtime,Allocation Rate (B / 1 sec),Rate,16296
+12/09/2026 12:13:29,System.Runtime,Number of Active Timers,Metric,8
+12/09/2026 12:13:29,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:29,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:29,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:29,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:29,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:29,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:29,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:29,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:29,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:29,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:29,System.Runtime,Number of Assemblies Loaded,Metric,210
+12/09/2026 12:13:29,System.Runtime,IL Bytes Jitted (B),Metric,1292281
+12/09/2026 12:13:29,System.Runtime,Number of Methods Jitted,Metric,17628
+12/09/2026 12:13:29,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,3.955999999999676
+12/09/2026 12:13:30,System.Runtime,CPU Usage (%),Metric,0.3367003367003367
+12/09/2026 12:13:30,System.Runtime,Working Set (MB),Metric,161.255424
+12/09/2026 12:13:30,System.Runtime,GC Heap Size (MB),Metric,19.795224
+12/09/2026 12:13:30,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:30,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:30,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:30,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:30,System.Runtime,ThreadPool Thread Count,Metric,6
+12/09/2026 12:13:30,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:30,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:30,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,43
+12/09/2026 12:13:30,System.Runtime,Allocation Rate (B / 1 sec),Rate,333720
+12/09/2026 12:13:30,System.Runtime,Number of Active Timers,Metric,27
+12/09/2026 12:13:30,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:30,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:30,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:30,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:30,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:30,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:30,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:30,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:30,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:30,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:30,System.Runtime,Number of Assemblies Loaded,Metric,210
+12/09/2026 12:13:30,System.Runtime,IL Bytes Jitted (B),Metric,1302984
+12/09/2026 12:13:30,System.Runtime,Number of Methods Jitted,Metric,17777
+12/09/2026 12:13:30,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,67.81840000000011
+12/09/2026 12:13:31,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,40
+12/09/2026 12:13:31,System.Runtime,CPU Usage (%),Metric,34.42982456140351
+12/09/2026 12:13:31,System.Runtime,Working Set (MB),Metric,179.781632
+12/09/2026 12:13:31,System.Runtime,GC Heap Size (MB),Metric,32.351856
+12/09/2026 12:13:31,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:31,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:31,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:31,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:31,System.Runtime,ThreadPool Thread Count,Metric,16
+12/09/2026 12:13:31,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,159
+12/09/2026 12:13:31,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:31,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,564
+12/09/2026 12:13:31,System.Runtime,Allocation Rate (B / 1 sec),Rate,12421168
+12/09/2026 12:13:31,System.Runtime,Number of Active Timers,Metric,19
+12/09/2026 12:13:31,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:31,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:31,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:31,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:31,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:31,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:31,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:31,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:31,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:31,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:31,System.Runtime,Number of Assemblies Loaded,Metric,215
+12/09/2026 12:13:31,System.Runtime,IL Bytes Jitted (B),Metric,1412355
+12/09/2026 12:13:31,System.Runtime,Number of Methods Jitted,Metric,19277
+12/09/2026 12:13:31,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,658.8478999999998
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.26611328125
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.26611328125
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.26611328125
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.92578125
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.458984375
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.458984375
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,27
+12/09/2026 12:13:32,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,33
+12/09/2026 12:13:32,System.Runtime,CPU Usage (%),Metric,29.732739420935413
+12/09/2026 12:13:32,System.Runtime,Working Set (MB),Metric,196.73088
+12/09/2026 12:13:32,System.Runtime,GC Heap Size (MB),Metric,43.869488
+12/09/2026 12:13:32,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:32,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:32,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:32,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:32,System.Runtime,ThreadPool Thread Count,Metric,16
+12/09/2026 12:13:32,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,51
+12/09/2026 12:13:32,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:32,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,819
+12/09/2026 12:13:32,System.Runtime,Allocation Rate (B / 1 sec),Rate,11471336
+12/09/2026 12:13:32,System.Runtime,Number of Active Timers,Metric,41
+12/09/2026 12:13:32,System.Runtime,GC Fragmentation (%),Metric,0.8380936126030505
+12/09/2026 12:13:32,System.Runtime,GC Committed Bytes (MB),Metric,22.720512
+12/09/2026 12:13:32,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:32,System.Runtime,% Time in GC since last GC (%),Metric,90
+12/09/2026 12:13:32,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:32,System.Runtime,Gen 0 Size (B),Metric,351136
+12/09/2026 12:13:32,System.Runtime,Gen 1 Size (B),Metric,2518880
+12/09/2026 12:13:32,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:32,System.Runtime,LOH Size (B),Metric,7435768
+12/09/2026 12:13:32,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,58240
+12/09/2026 12:13:32,System.Runtime,Number of Assemblies Loaded,Metric,218
+12/09/2026 12:13:32,System.Runtime,IL Bytes Jitted (B),Metric,1517937
+12/09/2026 12:13:32,System.Runtime,Number of Methods Jitted,Metric,20699
+12/09/2026 12:13:32,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,689.4535000000005
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.740234375
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.814453125
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.814453125
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.17578125
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.291015625
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.291015625
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,39
+12/09/2026 12:13:33,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,40
+12/09/2026 12:13:34,System.Runtime,CPU Usage (%),Metric,28.600405679513184
+12/09/2026 12:13:34,System.Runtime,Working Set (MB),Metric,206.385152
+12/09/2026 12:13:34,System.Runtime,GC Heap Size (MB),Metric,33.037624
+12/09/2026 12:13:34,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:34,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:34,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:34,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:34,System.Runtime,ThreadPool Thread Count,Metric,19
+12/09/2026 12:13:34,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,21
+12/09/2026 12:13:34,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:34,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,978
+12/09/2026 12:13:34,System.Runtime,Allocation Rate (B / 1 sec),Rate,13417176
+12/09/2026 12:13:34,System.Runtime,Number of Active Timers,Metric,35
+12/09/2026 12:13:34,System.Runtime,GC Fragmentation (%),Metric,12.295819046316241
+12/09/2026 12:13:34,System.Runtime,GC Committed Bytes (MB),Metric,50.36032
+12/09/2026 12:13:34,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:34,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:34,System.Runtime,Time paused by GC (ms / 1 sec),Rate,48.765
+12/09/2026 12:13:34,System.Runtime,Gen 0 Size (B),Metric,3110840
+12/09/2026 12:13:34,System.Runtime,Gen 1 Size (B),Metric,10006208
+12/09/2026 12:13:34,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:34,System.Runtime,LOH Size (B),Metric,10060424
+12/09/2026 12:13:34,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,296584
+12/09/2026 12:13:34,System.Runtime,Number of Assemblies Loaded,Metric,218
+12/09/2026 12:13:34,System.Runtime,IL Bytes Jitted (B),Metric,1589174
+12/09/2026 12:13:34,System.Runtime,Number of Methods Jitted,Metric,21891
+12/09/2026 12:13:34,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,465.4277999999995
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,2.08984375
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,2.625
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,2.625
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.685546875
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.7421875
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.7421875
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.13671875
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.69921875
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.931640625
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,62
+12/09/2026 12:13:34,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,32
+12/09/2026 12:13:35,System.Runtime,CPU Usage (%),Metric,26.608187134502923
+12/09/2026 12:13:35,System.Runtime,Working Set (MB),Metric,208.4864
+12/09/2026 12:13:35,System.Runtime,GC Heap Size (MB),Metric,47.1924
+12/09/2026 12:13:35,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:35,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:35,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:35,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:35,System.Runtime,ThreadPool Thread Count,Metric,24
+12/09/2026 12:13:35,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,17
+12/09/2026 12:13:35,System.Runtime,ThreadPool Queue Length,Metric,1
+12/09/2026 12:13:35,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1099
+12/09/2026 12:13:35,System.Runtime,Allocation Rate (B / 1 sec),Rate,14101344
+12/09/2026 12:13:35,System.Runtime,Number of Active Timers,Metric,48
+12/09/2026 12:13:35,System.Runtime,GC Fragmentation (%),Metric,12.295819046316241
+12/09/2026 12:13:35,System.Runtime,GC Committed Bytes (MB),Metric,50.36032
+12/09/2026 12:13:35,System.Runtime,Exception Count (Count / 1 sec),Rate,32
+12/09/2026 12:13:35,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:35,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:35,System.Runtime,Gen 0 Size (B),Metric,3110840
+12/09/2026 12:13:35,System.Runtime,Gen 1 Size (B),Metric,10006208
+12/09/2026 12:13:35,System.Runtime,Gen 2 Size (B),Metric,3135184
+12/09/2026 12:13:35,System.Runtime,LOH Size (B),Metric,10060424
+12/09/2026 12:13:35,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,296584
+12/09/2026 12:13:35,System.Runtime,Number of Assemblies Loaded,Metric,218
+12/09/2026 12:13:35,System.Runtime,IL Bytes Jitted (B),Metric,1632481
+12/09/2026 12:13:35,System.Runtime,Number of Methods Jitted,Metric,22395
+12/09/2026 12:13:35,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,503.40020000000004
+12/09/2026 12:13:35,System.Runtime,CPU Usage (%),Metric,38.46153846153846
+12/09/2026 12:13:35,System.Runtime,Working Set (MB),Metric,214.597632
+12/09/2026 12:13:35,System.Runtime,GC Heap Size (MB),Metric,27.968832
+12/09/2026 12:13:35,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:35,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:35,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:35,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:35,System.Runtime,ThreadPool Thread Count,Metric,24
+12/09/2026 12:13:35,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,13
+12/09/2026 12:13:35,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:35,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,829
+12/09/2026 12:13:35,System.Runtime,Allocation Rate (B / 1 sec),Rate,11191016
+12/09/2026 12:13:35,System.Runtime,Number of Active Timers,Metric,57
+12/09/2026 12:13:35,System.Runtime,GC Fragmentation (%),Metric,14.207824645406488
+12/09/2026 12:13:35,System.Runtime,GC Committed Bytes (MB),Metric,59.63776
+12/09/2026 12:13:35,System.Runtime,Exception Count (Count / 1 sec),Rate,52
+12/09/2026 12:13:35,System.Runtime,% Time in GC since last GC (%),Metric,2
+12/09/2026 12:13:35,System.Runtime,Time paused by GC (ms / 1 sec),Rate,68.795
+12/09/2026 12:13:35,System.Runtime,Gen 0 Size (B),Metric,4083208
+12/09/2026 12:13:35,System.Runtime,Gen 1 Size (B),Metric,3900800
+12/09/2026 12:13:35,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:35,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:35,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,300704
+12/09/2026 12:13:35,System.Runtime,Number of Assemblies Loaded,Metric,219
+12/09/2026 12:13:35,System.Runtime,IL Bytes Jitted (B),Metric,1664988
+12/09/2026 12:13:35,System.Runtime,Number of Methods Jitted,Metric,22662
+12/09/2026 12:13:35,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,289.72690000000057
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,2.4921875
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,2.96484375
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,3.1796875
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.36376953125
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.06640625
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.06640625
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.62109375
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.46484375
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=POST;http.response.status_code=200;http.route=api/authenticate;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.498046875
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,76
+12/09/2026 12:13:35,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,15
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.15625
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.701171875
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.728515625
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0765380859375
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.27392578125
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.34033203125
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,98
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,2
+12/09/2026 12:13:36,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:36,System.Runtime,CPU Usage (%),Metric,12.211221122112212
+12/09/2026 12:13:36,System.Runtime,Working Set (MB),Metric,215.691264
+12/09/2026 12:13:36,System.Runtime,GC Heap Size (MB),Metric,56.632496
+12/09/2026 12:13:36,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:36,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:36,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:36,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:36,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:36,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,46
+12/09/2026 12:13:36,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:36,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1987
+12/09/2026 12:13:36,System.Runtime,Allocation Rate (B / 1 sec),Rate,28579392
+12/09/2026 12:13:36,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:36,System.Runtime,GC Fragmentation (%),Metric,14.207824645406488
+12/09/2026 12:13:36,System.Runtime,GC Committed Bytes (MB),Metric,59.63776
+12/09/2026 12:13:36,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:36,System.Runtime,% Time in GC since last GC (%),Metric,2
+12/09/2026 12:13:36,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:36,System.Runtime,Gen 0 Size (B),Metric,4083208
+12/09/2026 12:13:36,System.Runtime,Gen 1 Size (B),Metric,3900800
+12/09/2026 12:13:36,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:36,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:36,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,300704
+12/09/2026 12:13:36,System.Runtime,Number of Assemblies Loaded,Metric,220
+12/09/2026 12:13:36,System.Runtime,IL Bytes Jitted (B),Metric,1699189
+12/09/2026 12:13:36,System.Runtime,Number of Methods Jitted,Metric,23277
+12/09/2026 12:13:36,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,659.9676
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.0234375
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.048828125
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.052734375
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00429534912109375
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0147705078125
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.020050048828125
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:37,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:37,System.Runtime,CPU Usage (%),Metric,11.160714285714286
+12/09/2026 12:13:37,System.Runtime,Working Set (MB),Metric,221.26592
+12/09/2026 12:13:37,System.Runtime,GC Heap Size (MB),Metric,59.24644
+12/09/2026 12:13:37,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:37,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:37,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:37,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:37,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:37,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,38
+12/09/2026 12:13:37,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:37,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1912
+12/09/2026 12:13:37,System.Runtime,Allocation Rate (B / 1 sec),Rate,31123608
+12/09/2026 12:13:37,System.Runtime,Number of Active Timers,Metric,108
+12/09/2026 12:13:37,System.Runtime,GC Fragmentation (%),Metric,4.291092955228488
+12/09/2026 12:13:37,System.Runtime,GC Committed Bytes (MB),Metric,59.891712
+12/09/2026 12:13:37,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:37,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:37,System.Runtime,Time paused by GC (ms / 1 sec),Rate,23.407999999999987
+12/09/2026 12:13:37,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:37,System.Runtime,Gen 1 Size (B),Metric,8277144
+12/09/2026 12:13:37,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:37,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:37,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,313064
+12/09/2026 12:13:37,System.Runtime,Number of Assemblies Loaded,Metric,220
+12/09/2026 12:13:37,System.Runtime,IL Bytes Jitted (B),Metric,1739274
+12/09/2026 12:13:37,System.Runtime,Number of Methods Jitted,Metric,23857
+12/09/2026 12:13:37,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,447.71590000000015
+12/09/2026 12:13:38,System.Runtime,CPU Usage (%),Metric,13.363533408833522
+12/09/2026 12:13:38,System.Runtime,Working Set (MB),Metric,225.386496
+12/09/2026 12:13:38,System.Runtime,GC Heap Size (MB),Metric,61.76488
+12/09/2026 12:13:38,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:38,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:38,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:38,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:38,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:38,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,35
+12/09/2026 12:13:38,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:38,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1770
+12/09/2026 12:13:38,System.Runtime,Allocation Rate (B / 1 sec),Rate,30133744
+12/09/2026 12:13:38,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:38,System.Runtime,GC Fragmentation (%),Metric,0.4686608889023222
+12/09/2026 12:13:38,System.Runtime,GC Committed Bytes (MB),Metric,64.086016
+12/09/2026 12:13:38,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:38,System.Runtime,% Time in GC since last GC (%),Metric,2
+12/09/2026 12:13:38,System.Runtime,Time paused by GC (ms / 1 sec),Rate,20.99600000000001
+12/09/2026 12:13:38,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:38,System.Runtime,Gen 1 Size (B),Metric,11227128
+12/09/2026 12:13:38,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:38,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:38,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,317184
+12/09/2026 12:13:38,System.Runtime,Number of Assemblies Loaded,Metric,220
+12/09/2026 12:13:38,System.Runtime,IL Bytes Jitted (B),Metric,1820443
+12/09/2026 12:13:38,System.Runtime,Number of Methods Jitted,Metric,24886
+12/09/2026 12:13:38,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,639.2754999999997
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01953125
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0390625
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.041015625
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.003314971923828125
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0075836181640625
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0083160400390625
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,99
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,1
+12/09/2026 12:13:38,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.03125
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.12109375
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.1484375
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00506591796875
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.071533203125
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0770263671875
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,94
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,5
+12/09/2026 12:13:39,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,1
+12/09/2026 12:13:39,System.Runtime,CPU Usage (%),Metric,9.769484083424809
+12/09/2026 12:13:39,System.Runtime,Working Set (MB),Metric,229.15072
+12/09/2026 12:13:39,System.Runtime,GC Heap Size (MB),Metric,59.245888
+12/09/2026 12:13:39,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:39,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:39,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:39,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:39,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:39,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,18
+12/09/2026 12:13:39,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:39,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1445
+12/09/2026 12:13:39,System.Runtime,Allocation Rate (B / 1 sec),Rate,25187720
+12/09/2026 12:13:39,System.Runtime,Number of Active Timers,Metric,83
+12/09/2026 12:13:39,System.Runtime,GC Fragmentation (%),Metric,0.573752832508494
+12/09/2026 12:13:39,System.Runtime,GC Committed Bytes (MB),Metric,68.28032
+12/09/2026 12:13:39,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:39,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:39,System.Runtime,Time paused by GC (ms / 1 sec),Rate,16.682999999999993
+12/09/2026 12:13:39,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:39,System.Runtime,Gen 1 Size (B),Metric,15288912
+12/09/2026 12:13:39,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:39,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:39,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,317184
+12/09/2026 12:13:39,System.Runtime,Number of Assemblies Loaded,Metric,220
+12/09/2026 12:13:39,System.Runtime,IL Bytes Jitted (B),Metric,1937182
+12/09/2026 12:13:39,System.Runtime,Number of Methods Jitted,Metric,26189
+12/09/2026 12:13:39,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,558.0941000000003
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.025390625
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.158203125
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.171875
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0034942626953125
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.06591796875
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0908203125
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,99
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,1
+12/09/2026 12:13:40,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:40,System.Runtime,CPU Usage (%),Metric,12.975391498881432
+12/09/2026 12:13:40,System.Runtime,Working Set (MB),Metric,234.631168
+12/09/2026 12:13:40,System.Runtime,GC Heap Size (MB),Metric,60.105592
+12/09/2026 12:13:40,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:40,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:40,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:40,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:40,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:40,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,31
+12/09/2026 12:13:40,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:40,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1832
+12/09/2026 12:13:40,System.Runtime,Allocation Rate (B / 1 sec),Rate,28460048
+12/09/2026 12:13:40,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:13:40,System.Runtime,GC Fragmentation (%),Metric,0.6612201357630818
+12/09/2026 12:13:40,System.Runtime,GC Committed Bytes (MB),Metric,72.474624
+12/09/2026 12:13:40,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:40,System.Runtime,% Time in GC since last GC (%),Metric,2
+12/09/2026 12:13:40,System.Runtime,Time paused by GC (ms / 1 sec),Rate,22.028999999999996
+12/09/2026 12:13:40,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:40,System.Runtime,Gen 1 Size (B),Metric,19583256
+12/09/2026 12:13:40,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:40,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:40,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,317184
+12/09/2026 12:13:40,System.Runtime,Number of Assemblies Loaded,Metric,220
+12/09/2026 12:13:40,System.Runtime,IL Bytes Jitted (B),Metric,2007736
+12/09/2026 12:13:40,System.Runtime,Number of Methods Jitted,Metric,26969
+12/09/2026 12:13:40,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,571.2641999999996
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.017578125
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.033203125
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.046875
+12/09/2026 12:13:41,System.Runtime,CPU Usage (%),Metric,10.367892976588628
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.002368927001953125
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.003143310546875
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.03289794921875
+12/09/2026 12:13:41,System.Runtime,Working Set (MB),Metric,245.567488
+12/09/2026 12:13:41,System.Runtime,GC Heap Size (MB),Metric,63.620928
+12/09/2026 12:13:41,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:41,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:41,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:41,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:41,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:41,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:41,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,38
+12/09/2026 12:13:41,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:41,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1818
+12/09/2026 12:13:41,System.Runtime,Allocation Rate (B / 1 sec),Rate,31147520
+12/09/2026 12:13:41,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:41,System.Runtime,GC Fragmentation (%),Metric,0.7275000613701069
+12/09/2026 12:13:41,System.Runtime,GC Committed Bytes (MB),Metric,76.668928
+12/09/2026 12:13:41,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:41,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:41,System.Runtime,Time paused by GC (ms / 1 sec),Rate,17.16700000000003
+12/09/2026 12:13:41,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:41,System.Runtime,Gen 1 Size (B),Metric,23583120
+12/09/2026 12:13:41,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:41,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:41,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,317184
+12/09/2026 12:13:41,System.Runtime,Number of Assemblies Loaded,Metric,220
+12/09/2026 12:13:41,System.Runtime,IL Bytes Jitted (B),Metric,2088581
+12/09/2026 12:13:41,System.Runtime,Number of Methods Jitted,Metric,27988
+12/09/2026 12:13:41,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,412.34029999999984
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01953125
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.021484375
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.03515625
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00213623046875
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002696990966796875
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.014678955078125
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:42,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:42,System.Runtime,CPU Usage (%),Metric,9.977324263038549
+12/09/2026 12:13:42,System.Runtime,Working Set (MB),Metric,253.29664
+12/09/2026 12:13:42,System.Runtime,GC Heap Size (MB),Metric,66.574
+12/09/2026 12:13:42,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:42,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:42,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:42,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:42,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:42,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,29
+12/09/2026 12:13:42,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:42,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1750
+12/09/2026 12:13:42,System.Runtime,Allocation Rate (B / 1 sec),Rate,30568944
+12/09/2026 12:13:42,System.Runtime,Number of Active Timers,Metric,104
+12/09/2026 12:13:42,System.Runtime,GC Fragmentation (%),Metric,0.7840729390967877
+12/09/2026 12:13:42,System.Runtime,GC Committed Bytes (MB),Metric,80.863232
+12/09/2026 12:13:42,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:42,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:42,System.Runtime,Time paused by GC (ms / 1 sec),Rate,12.073999999999955
+12/09/2026 12:13:42,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:42,System.Runtime,Gen 1 Size (B),Metric,27613080
+12/09/2026 12:13:42,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:42,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:42,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,317184
+12/09/2026 12:13:42,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:42,System.Runtime,IL Bytes Jitted (B),Metric,2263660
+12/09/2026 12:13:42,System.Runtime,Number of Methods Jitted,Metric,30247
+12/09/2026 12:13:42,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,746.5859999999993
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01953125
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.025390625
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.002170562744140625
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.005523681640625
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00555419921875
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,99
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,1
+12/09/2026 12:13:43,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:43,System.Runtime,CPU Usage (%),Metric,11.3561190738699
+12/09/2026 12:13:43,System.Runtime,Working Set (MB),Metric,259.260416
+12/09/2026 12:13:43,System.Runtime,GC Heap Size (MB),Metric,69.198248
+12/09/2026 12:13:43,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:43,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:43,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:43,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:43,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:43,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,21
+12/09/2026 12:13:43,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:43,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1773
+12/09/2026 12:13:43,System.Runtime,Allocation Rate (B / 1 sec),Rate,30240864
+12/09/2026 12:13:43,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:13:43,System.Runtime,GC Fragmentation (%),Metric,0.8318991638847723
+12/09/2026 12:13:43,System.Runtime,GC Committed Bytes (MB),Metric,85.057536
+12/09/2026 12:13:43,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:43,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:43,System.Runtime,Time paused by GC (ms / 1 sec),Rate,12.735000000000014
+12/09/2026 12:13:43,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:43,System.Runtime,Gen 1 Size (B),Metric,31686600
+12/09/2026 12:13:43,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:43,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:43,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,317184
+12/09/2026 12:13:43,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:43,System.Runtime,IL Bytes Jitted (B),Metric,2364884
+12/09/2026 12:13:43,System.Runtime,Number of Methods Jitted,Metric,31655
+12/09/2026 12:13:43,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,507.09320000000116
+12/09/2026 12:13:44,System.Runtime,CPU Usage (%),Metric,10.770975056689343
+12/09/2026 12:13:44,System.Runtime,Working Set (MB),Metric,261.2224
+12/09/2026 12:13:44,System.Runtime,GC Heap Size (MB),Metric,72.780488
+12/09/2026 12:13:44,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:44,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:44,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:44,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:44,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:44,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,27
+12/09/2026 12:13:44,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:44,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1792
+12/09/2026 12:13:44,System.Runtime,Allocation Rate (B / 1 sec),Rate,31001528
+12/09/2026 12:13:44,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:13:44,System.Runtime,GC Fragmentation (%),Metric,0.8738741153650808
+12/09/2026 12:13:44,System.Runtime,GC Committed Bytes (MB),Metric,89.25184
+12/09/2026 12:13:44,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:44,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:44,System.Runtime,Time paused by GC (ms / 1 sec),Rate,19.773000000000025
+12/09/2026 12:13:44,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:44,System.Runtime,Gen 1 Size (B),Metric,35926792
+12/09/2026 12:13:44,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:44,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:44,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,329544
+12/09/2026 12:13:44,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:44,System.Runtime,IL Bytes Jitted (B),Metric,2477651
+12/09/2026 12:13:44,System.Runtime,Number of Methods Jitted,Metric,32859
+12/09/2026 12:13:44,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,594.8312999999998
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.021484375
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.041015625
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.048828125
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0047760009765625
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0125732421875
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.03424072265625
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,98
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:44,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.021484375
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.029296875
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.033203125
+12/09/2026 12:13:45,System.Runtime,CPU Usage (%),Metric,11.086717892425906
+12/09/2026 12:13:45,System.Runtime,Working Set (MB),Metric,267.227136
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.002941131591796875
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0069580078125
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00716400146484375
+12/09/2026 12:13:45,System.Runtime,GC Heap Size (MB),Metric,75.815648
+12/09/2026 12:13:45,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:45,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:45,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:45,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:45,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:45,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:45,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:45,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1790
+12/09/2026 12:13:45,System.Runtime,Allocation Rate (B / 1 sec),Rate,30687104
+12/09/2026 12:13:45,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:45,System.Runtime,GC Fragmentation (%),Metric,0.9087059956273544
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:45,System.Runtime,GC Committed Bytes (MB),Metric,93.51168
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:45,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:45,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:45,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:45,System.Runtime,Time paused by GC (ms / 1 sec),Rate,15.757000000000005
+12/09/2026 12:13:45,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:45,System.Runtime,Gen 1 Size (B),Metric,39868864
+12/09/2026 12:13:45,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:45,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:45,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,337784
+12/09/2026 12:13:45,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:45,System.Runtime,IL Bytes Jitted (B),Metric,2537971
+12/09/2026 12:13:45,System.Runtime,Number of Methods Jitted,Metric,33806
+12/09/2026 12:13:45,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,711.3238000000001
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01953125
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0390625
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.05078125
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00269317626953125
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00714874267578125
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0087890625
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,98
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,2
+12/09/2026 12:13:46,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:46,System.Runtime,CPU Usage (%),Metric,10.925306577480491
+12/09/2026 12:13:46,System.Runtime,Working Set (MB),Metric,272.4864
+12/09/2026 12:13:46,System.Runtime,GC Heap Size (MB),Metric,78.895864
+12/09/2026 12:13:46,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:46,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:46,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:46,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:46,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:46,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,18
+12/09/2026 12:13:46,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:46,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1808
+12/09/2026 12:13:46,System.Runtime,Allocation Rate (B / 1 sec),Rate,30500416
+12/09/2026 12:13:46,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:13:46,System.Runtime,GC Fragmentation (%),Metric,0.9392374605357634
+12/09/2026 12:13:46,System.Runtime,GC Committed Bytes (MB),Metric,97.705984
+12/09/2026 12:13:46,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:46,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:46,System.Runtime,Time paused by GC (ms / 1 sec),Rate,17.19399999999996
+12/09/2026 12:13:46,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:46,System.Runtime,Gen 1 Size (B),Metric,43982192
+12/09/2026 12:13:46,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:46,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:46,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,350144
+12/09/2026 12:13:46,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:46,System.Runtime,IL Bytes Jitted (B),Metric,2628165
+12/09/2026 12:13:46,System.Runtime,Number of Methods Jitted,Metric,34822
+12/09/2026 12:13:46,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,877.8999000000003
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.021484375
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.037109375
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.04296875
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.002254486083984375
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0045166015625
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.009918212890625
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,97
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,2
+12/09/2026 12:13:47,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:47,System.Runtime,CPU Usage (%),Metric,12.17877094972067
+12/09/2026 12:13:47,System.Runtime,Working Set (MB),Metric,277.778432
+12/09/2026 12:13:47,System.Runtime,GC Heap Size (MB),Metric,81.294272
+12/09/2026 12:13:47,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:47,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:47,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:47,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:47,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:47,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,17
+12/09/2026 12:13:47,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:47,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1780
+12/09/2026 12:13:47,System.Runtime,Allocation Rate (B / 1 sec),Rate,29833416
+12/09/2026 12:13:47,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:47,System.Runtime,GC Fragmentation (%),Metric,0.9668758841282361
+12/09/2026 12:13:47,System.Runtime,GC Committed Bytes (MB),Metric,101.900288
+12/09/2026 12:13:47,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:47,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:47,System.Runtime,Time paused by GC (ms / 1 sec),Rate,17.374000000000024
+12/09/2026 12:13:47,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:47,System.Runtime,Gen 1 Size (B),Metric,48177712
+12/09/2026 12:13:47,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:47,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:47,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:47,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:47,System.Runtime,IL Bytes Jitted (B),Metric,2686482
+12/09/2026 12:13:47,System.Runtime,Number of Methods Jitted,Metric,35522
+12/09/2026 12:13:47,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,880.2916999999998
+12/09/2026 12:13:48,System.Runtime,CPU Usage (%),Metric,9.841628959276019
+12/09/2026 12:13:48,System.Runtime,Working Set (MB),Metric,284.020736
+12/09/2026 12:13:48,System.Runtime,GC Heap Size (MB),Metric,82.842608
+12/09/2026 12:13:48,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:48,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:48,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:48,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:48,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:48,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,19
+12/09/2026 12:13:48,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:48,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1748
+12/09/2026 12:13:48,System.Runtime,Allocation Rate (B / 1 sec),Rate,29280824
+12/09/2026 12:13:48,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:13:48,System.Runtime,GC Fragmentation (%),Metric,0.9919141827471891
+12/09/2026 12:13:48,System.Runtime,GC Committed Bytes (MB),Metric,106.094592
+12/09/2026 12:13:48,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:48,System.Runtime,% Time in GC since last GC (%),Metric,2
+12/09/2026 12:13:48,System.Runtime,Time paused by GC (ms / 1 sec),Rate,28.079000000000008
+12/09/2026 12:13:48,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:48,System.Runtime,Gen 1 Size (B),Metric,52269672
+12/09/2026 12:13:48,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:48,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:48,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:48,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:48,System.Runtime,IL Bytes Jitted (B),Metric,2706416
+12/09/2026 12:13:48,System.Runtime,Number of Methods Jitted,Metric,35689
+12/09/2026 12:13:48,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,711.2994999999992
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.017578125
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.044921875
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.0625
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.002410888671875
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.008453369140625
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0114288330078125
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,98
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,2
+12/09/2026 12:13:48,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.015625
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.03515625
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.044921875
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00212860107421875
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0040130615234375
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0064849853515625
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,97
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,2
+12/09/2026 12:13:49,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:49,System.Runtime,CPU Usage (%),Metric,11.674008810572687
+12/09/2026 12:13:49,System.Runtime,Working Set (MB),Metric,288.473088
+12/09/2026 12:13:49,System.Runtime,GC Heap Size (MB),Metric,84.655312
+12/09/2026 12:13:49,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:49,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:49,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:49,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:49,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:49,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,7
+12/09/2026 12:13:49,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:49,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1752
+12/09/2026 12:13:49,System.Runtime,Allocation Rate (B / 1 sec),Rate,29689408
+12/09/2026 12:13:49,System.Runtime,Number of Active Timers,Metric,106
+12/09/2026 12:13:49,System.Runtime,GC Fragmentation (%),Metric,1.0135020197343814
+12/09/2026 12:13:49,System.Runtime,GC Committed Bytes (MB),Metric,110.288896
+12/09/2026 12:13:49,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:49,System.Runtime,% Time in GC since last GC (%),Metric,2
+12/09/2026 12:13:49,System.Runtime,Time paused by GC (ms / 1 sec),Rate,22.784999999999968
+12/09/2026 12:13:49,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:49,System.Runtime,Gen 1 Size (B),Metric,56257424
+12/09/2026 12:13:49,System.Runtime,Gen 2 Size (B),Metric,10588008
+12/09/2026 12:13:49,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:49,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:49,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:49,System.Runtime,IL Bytes Jitted (B),Metric,2743412
+12/09/2026 12:13:49,System.Runtime,Number of Methods Jitted,Metric,36120
+12/09/2026 12:13:49,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,914.7103999999999
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.015625
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.025390625
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.037109375
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001953125
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00298309326171875
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0063323974609375
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:50,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:50,System.Runtime,CPU Usage (%),Metric,9.410430839002268
+12/09/2026 12:13:50,System.Runtime,Working Set (MB),Metric,245.342208
+12/09/2026 12:13:50,System.Runtime,GC Heap Size (MB),Metric,30.204112
+12/09/2026 12:13:50,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,2
+12/09/2026 12:13:50,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,2
+12/09/2026 12:13:50,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:50,System.Runtime,Gen 0 GC Budget (MB),Metric,32
+12/09/2026 12:13:50,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:50,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,12
+12/09/2026 12:13:50,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:50,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1777
+12/09/2026 12:13:50,System.Runtime,Allocation Rate (B / 1 sec),Rate,30062528
+12/09/2026 12:13:50,System.Runtime,Number of Active Timers,Metric,106
+12/09/2026 12:13:50,System.Runtime,GC Fragmentation (%),Metric,12.930968476466097
+12/09/2026 12:13:50,System.Runtime,GC Committed Bytes (MB),Metric,66.1504
+12/09/2026 12:13:50,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:50,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:50,System.Runtime,Time paused by GC (ms / 1 sec),Rate,26.709000000000003
+12/09/2026 12:13:50,System.Runtime,Gen 0 Size (B),Metric,830624
+12/09/2026 12:13:50,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:13:50,System.Runtime,Gen 2 Size (B),Metric,13406328
+12/09/2026 12:13:50,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:50,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:50,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:50,System.Runtime,IL Bytes Jitted (B),Metric,2774393
+12/09/2026 12:13:50,System.Runtime,Number of Methods Jitted,Metric,36552
+12/09/2026 12:13:50,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,810.5761000000002
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.029296875
+12/09/2026 12:13:51,System.Runtime,CPU Usage (%),Metric,9.131403118040089
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0016574859619140625
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002685546875
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00347137451171875
+12/09/2026 12:13:51,System.Runtime,Working Set (MB),Metric,245.051392
+12/09/2026 12:13:51,System.Runtime,GC Heap Size (MB),Metric,32.871824
+12/09/2026 12:13:51,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:51,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:51,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,99
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,1
+12/09/2026 12:13:51,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:51,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:51,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:51,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,18
+12/09/2026 12:13:51,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:51,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1754
+12/09/2026 12:13:51,System.Runtime,Allocation Rate (B / 1 sec),Rate,29869648
+12/09/2026 12:13:51,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:51,System.Runtime,GC Fragmentation (%),Metric,1.7620186959017903
+12/09/2026 12:13:51,System.Runtime,GC Committed Bytes (MB),Metric,66.1504
+12/09/2026 12:13:51,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:51,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:51,System.Runtime,Time paused by GC (ms / 1 sec),Rate,18.557000000000016
+12/09/2026 12:13:51,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:51,System.Runtime,Gen 1 Size (B),Metric,5199416
+12/09/2026 12:13:51,System.Runtime,Gen 2 Size (B),Metric,13406328
+12/09/2026 12:13:51,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:51,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:51,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:51,System.Runtime,IL Bytes Jitted (B),Metric,2814254
+12/09/2026 12:13:51,System.Runtime,Number of Methods Jitted,Metric,37095
+12/09/2026 12:13:51,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,882.8498000000018
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.021484375
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.0234375
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001689910888671875
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002826690673828125
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.003131866455078125
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:52,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:52,System.Runtime,CPU Usage (%),Metric,10.491071428571429
+12/09/2026 12:13:52,System.Runtime,Working Set (MB),Metric,246.829056
+12/09/2026 12:13:52,System.Runtime,GC Heap Size (MB),Metric,62.810952
+12/09/2026 12:13:52,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:52,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:52,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:52,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:52,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:52,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,17
+12/09/2026 12:13:52,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:52,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1769
+12/09/2026 12:13:52,System.Runtime,Allocation Rate (B / 1 sec),Rate,29918464
+12/09/2026 12:13:52,System.Runtime,Number of Active Timers,Metric,106
+12/09/2026 12:13:52,System.Runtime,GC Fragmentation (%),Metric,1.7620186959017903
+12/09/2026 12:13:52,System.Runtime,GC Committed Bytes (MB),Metric,66.1504
+12/09/2026 12:13:52,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:52,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:52,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:52,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:52,System.Runtime,Gen 1 Size (B),Metric,5199416
+12/09/2026 12:13:52,System.Runtime,Gen 2 Size (B),Metric,13406328
+12/09/2026 12:13:52,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:52,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:52,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:52,System.Runtime,IL Bytes Jitted (B),Metric,2861675
+12/09/2026 12:13:52,System.Runtime,Number of Methods Jitted,Metric,37761
+12/09/2026 12:13:52,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,991.1022999999986
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.03515625
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.046875
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0019474029541015625
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0123291015625
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0128173828125
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:53,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:53,System.Runtime,CPU Usage (%),Metric,9.97830802603037
+12/09/2026 12:13:53,System.Runtime,Working Set (MB),Metric,283.168768
+12/09/2026 12:13:53,System.Runtime,GC Heap Size (MB),Metric,92.887432
+12/09/2026 12:13:53,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:53,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:53,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:53,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:53,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:53,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,12
+12/09/2026 12:13:53,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:53,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1773
+12/09/2026 12:13:53,System.Runtime,Allocation Rate (B / 1 sec),Rate,29935152
+12/09/2026 12:13:53,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:53,System.Runtime,GC Fragmentation (%),Metric,1.7620186959017903
+12/09/2026 12:13:53,System.Runtime,GC Committed Bytes (MB),Metric,66.1504
+12/09/2026 12:13:53,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:53,System.Runtime,% Time in GC since last GC (%),Metric,1
+12/09/2026 12:13:53,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:53,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:53,System.Runtime,Gen 1 Size (B),Metric,5199416
+12/09/2026 12:13:53,System.Runtime,Gen 2 Size (B),Metric,13406328
+12/09/2026 12:13:53,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:53,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:53,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:53,System.Runtime,IL Bytes Jitted (B),Metric,2901341
+12/09/2026 12:13:53,System.Runtime,Number of Methods Jitted,Metric,38282
+12/09/2026 12:13:53,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,898.8247999999985
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.02734375
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.033203125
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0016117095947265625
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00249481201171875
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.002838134765625
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:54,System.Runtime,CPU Usage (%),Metric,9.523809523809524
+12/09/2026 12:13:54,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:54,System.Runtime,Working Set (MB),Metric,284.22144
+12/09/2026 12:13:54,System.Runtime,GC Heap Size (MB),Metric,61.467312
+12/09/2026 12:13:54,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:54,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:54,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:54,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:54,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:54,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:54,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:54,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1760
+12/09/2026 12:13:54,System.Runtime,Allocation Rate (B / 1 sec),Rate,29348896
+12/09/2026 12:13:54,System.Runtime,Number of Active Timers,Metric,104
+12/09/2026 12:13:54,System.Runtime,GC Fragmentation (%),Metric,1.6956140346679287
+12/09/2026 12:13:54,System.Runtime,GC Committed Bytes (MB),Metric,98.926592
+12/09/2026 12:13:54,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:54,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:54,System.Runtime,Time paused by GC (ms / 1 sec),Rate,17.684000000000026
+12/09/2026 12:13:54,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:54,System.Runtime,Gen 1 Size (B),Metric,9510008
+12/09/2026 12:13:54,System.Runtime,Gen 2 Size (B),Metric,13406328
+12/09/2026 12:13:54,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:54,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:54,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:54,System.Runtime,IL Bytes Jitted (B),Metric,2927762
+12/09/2026 12:13:54,System.Runtime,Number of Methods Jitted,Metric,38602
+12/09/2026 12:13:54,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,756.679500000002
+12/09/2026 12:13:55,System.Runtime,CPU Usage (%),Metric,9.63718820861678
+12/09/2026 12:13:55,System.Runtime,Working Set (MB),Metric,285.097984
+12/09/2026 12:13:55,System.Runtime,GC Heap Size (MB),Metric,92.320144
+12/09/2026 12:13:55,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:55,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:55,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:55,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:55,System.Runtime,ThreadPool Thread Count,Metric,29
+12/09/2026 12:13:55,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,21
+12/09/2026 12:13:55,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:55,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1831
+12/09/2026 12:13:55,System.Runtime,Allocation Rate (B / 1 sec),Rate,30701456
+12/09/2026 12:13:55,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:55,System.Runtime,GC Fragmentation (%),Metric,1.6956140346679287
+12/09/2026 12:13:55,System.Runtime,GC Committed Bytes (MB),Metric,98.926592
+12/09/2026 12:13:55,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:55,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:55,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:55,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:55,System.Runtime,Gen 1 Size (B),Metric,9510008
+12/09/2026 12:13:55,System.Runtime,Gen 2 Size (B),Metric,13406328
+12/09/2026 12:13:55,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:55,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:55,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:55,System.Runtime,IL Bytes Jitted (B),Metric,2975327
+12/09/2026 12:13:55,System.Runtime,Number of Methods Jitted,Metric,39082
+12/09/2026 12:13:55,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,983.0253999999986
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.02734375
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001537322998046875
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00217437744140625
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00653839111328125
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:55,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:56,System.Runtime,CPU Usage (%),Metric,8.156424581005586
+12/09/2026 12:13:56,System.Runtime,Working Set (MB),Metric,278.786048
+12/09/2026 12:13:56,System.Runtime,GC Heap Size (MB),Metric,50.618856
+12/09/2026 12:13:56,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:56,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:56,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:56,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:56,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:13:56,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,26
+12/09/2026 12:13:56,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:56,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1803
+12/09/2026 12:13:56,System.Runtime,Allocation Rate (B / 1 sec),Rate,30476464
+12/09/2026 12:13:56,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:56,System.Runtime,GC Fragmentation (%),Metric,10.3182716783027
+12/09/2026 12:13:56,System.Runtime,GC Committed Bytes (MB),Metric,94.953472
+12/09/2026 12:13:56,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:56,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:56,System.Runtime,Time paused by GC (ms / 1 sec),Rate,10.617999999999995
+12/09/2026 12:13:56,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:56,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:13:56,System.Runtime,Gen 2 Size (B),Metric,13993512
+12/09/2026 12:13:56,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:56,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:56,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:56,System.Runtime,IL Bytes Jitted (B),Metric,2993838
+12/09/2026 12:13:56,System.Runtime,Number of Methods Jitted,Metric,39326
+12/09/2026 12:13:56,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,614.0938000000024
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.015625
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.029296875
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.037109375
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001567840576171875
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00592041015625
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00994873046875
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:56,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:57,System.Runtime,CPU Usage (%),Metric,5.151175811870101
+12/09/2026 12:13:57,System.Runtime,Working Set (MB),Metric,279.28576
+12/09/2026 12:13:57,System.Runtime,GC Heap Size (MB),Metric,80.6152
+12/09/2026 12:13:57,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:57,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:57,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:57,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:57,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:13:57,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,29
+12/09/2026 12:13:57,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:57,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1770
+12/09/2026 12:13:57,System.Runtime,Allocation Rate (B / 1 sec),Rate,29899840
+12/09/2026 12:13:57,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:57,System.Runtime,GC Fragmentation (%),Metric,10.3182716783027
+12/09/2026 12:13:57,System.Runtime,GC Committed Bytes (MB),Metric,94.953472
+12/09/2026 12:13:57,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:57,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:57,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:57,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:57,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:13:57,System.Runtime,Gen 2 Size (B),Metric,13993512
+12/09/2026 12:13:57,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:57,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:57,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:57,System.Runtime,IL Bytes Jitted (B),Metric,3022608
+12/09/2026 12:13:57,System.Runtime,Number of Methods Jitted,Metric,39708
+12/09/2026 12:13:57,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,503.87019999999757
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.021484375
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.029296875
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001499176025390625
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002361297607421875
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.002681732177734375
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:57,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:58,System.Runtime,CPU Usage (%),Metric,2.9966703662597114
+12/09/2026 12:13:58,System.Runtime,Working Set (MB),Metric,278.687744
+12/09/2026 12:13:58,System.Runtime,GC Heap Size (MB),Metric,50.338552
+12/09/2026 12:13:58,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:13:58,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:58,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:58,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:58,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:13:58,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,18
+12/09/2026 12:13:58,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:58,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1790
+12/09/2026 12:13:58,System.Runtime,Allocation Rate (B / 1 sec),Rate,30448688
+12/09/2026 12:13:58,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:13:58,System.Runtime,GC Fragmentation (%),Metric,0.9965127621029267
+12/09/2026 12:13:58,System.Runtime,GC Committed Bytes (MB),Metric,95.219712
+12/09/2026 12:13:58,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:13:58,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:58,System.Runtime,Time paused by GC (ms / 1 sec),Rate,19.855999999999995
+12/09/2026 12:13:58,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:58,System.Runtime,Gen 1 Size (B),Metric,5663296
+12/09/2026 12:13:58,System.Runtime,Gen 2 Size (B),Metric,13993512
+12/09/2026 12:13:58,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:58,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:58,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:58,System.Runtime,IL Bytes Jitted (B),Metric,3023399
+12/09/2026 12:13:58,System.Runtime,Number of Methods Jitted,Metric,39717
+12/09/2026 12:13:58,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,2.4465000000018335
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.01953125
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.025390625
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0014705657958984375
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00223541259765625
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0216064453125
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:13:58,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.01953125
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.03125
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00142669677734375
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002414703369140625
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.002574920654296875
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,99
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,1
+12/09/2026 12:13:59,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:13:59,System.Runtime,CPU Usage (%),Metric,2.5330396475770924
+12/09/2026 12:13:59,System.Runtime,Working Set (MB),Metric,278.69184
+12/09/2026 12:13:59,System.Runtime,GC Heap Size (MB),Metric,80.76332
+12/09/2026 12:13:59,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:59,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:59,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:59,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:13:59,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:13:59,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,18
+12/09/2026 12:13:59,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:13:59,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1785
+12/09/2026 12:13:59,System.Runtime,Allocation Rate (B / 1 sec),Rate,30382816
+12/09/2026 12:13:59,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:13:59,System.Runtime,GC Fragmentation (%),Metric,0.9965127621029267
+12/09/2026 12:13:59,System.Runtime,GC Committed Bytes (MB),Metric,95.219712
+12/09/2026 12:13:59,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:13:59,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:13:59,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:13:59,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:13:59,System.Runtime,Gen 1 Size (B),Metric,5663296
+12/09/2026 12:13:59,System.Runtime,Gen 2 Size (B),Metric,13993512
+12/09/2026 12:13:59,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:13:59,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:13:59,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:13:59,System.Runtime,IL Bytes Jitted (B),Metric,3023399
+12/09/2026 12:13:59,System.Runtime,Number of Methods Jitted,Metric,39717
+12/09/2026 12:13:59,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,0
+12/09/2026 12:14:00,System.Runtime,CPU Usage (%),Metric,4.298642533936651
+12/09/2026 12:14:00,System.Runtime,Working Set (MB),Metric,273.289216
+12/09/2026 12:14:00,System.Runtime,GC Heap Size (MB),Metric,41.654864
+12/09/2026 12:14:00,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:00,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:00,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:00,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:00,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:14:00,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,26
+12/09/2026 12:14:00,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:00,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1749
+12/09/2026 12:14:00,System.Runtime,Allocation Rate (B / 1 sec),Rate,29172376
+12/09/2026 12:14:00,System.Runtime,Number of Active Timers,Metric,106
+12/09/2026 12:14:00,System.Runtime,GC Fragmentation (%),Metric,10.08188150463732
+12/09/2026 12:14:00,System.Runtime,GC Committed Bytes (MB),Metric,95.858688
+12/09/2026 12:14:00,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:00,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:00,System.Runtime,Time paused by GC (ms / 1 sec),Rate,10.101999999999975
+12/09/2026 12:14:00,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:00,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:14:00,System.Runtime,Gen 2 Size (B),Metric,14778616
+12/09/2026 12:14:00,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:00,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:14:00,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:00,System.Runtime,IL Bytes Jitted (B),Metric,3023913
+12/09/2026 12:14:00,System.Runtime,Number of Methods Jitted,Metric,39724
+12/09/2026 12:14:00,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,10.815899999997782
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.021484375
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.0234375
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00136566162109375
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002155303955078125
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00238800048828125
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:00,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:01,System.Runtime,CPU Usage (%),Metric,3.1390134529147984
+12/09/2026 12:14:01,System.Runtime,Working Set (MB),Metric,273.313792
+12/09/2026 12:14:01,System.Runtime,GC Heap Size (MB),Metric,71.691624
+12/09/2026 12:14:01,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:01,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:01,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:01,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:01,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:14:01,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,17
+12/09/2026 12:14:01,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:01,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1762
+12/09/2026 12:14:01,System.Runtime,Allocation Rate (B / 1 sec),Rate,29978568
+12/09/2026 12:14:01,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:14:01,System.Runtime,GC Fragmentation (%),Metric,10.08188150463732
+12/09/2026 12:14:01,System.Runtime,GC Committed Bytes (MB),Metric,95.858688
+12/09/2026 12:14:01,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:01,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:01,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:01,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:01,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:14:01,System.Runtime,Gen 2 Size (B),Metric,14778616
+12/09/2026 12:14:01,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:01,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:14:01,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:01,System.Runtime,IL Bytes Jitted (B),Metric,3023913
+12/09/2026 12:14:01,System.Runtime,Number of Methods Jitted,Metric,39724
+12/09/2026 12:14:01,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,0
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.017578125
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.01953125
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0012302398681640625
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00201416015625
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.002536773681640625
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:01,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.021484375
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.03125
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001293182373046875
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0019474029541015625
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00199127197265625
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:02,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:02,System.Runtime,CPU Usage (%),Metric,3.7280701754385963
+12/09/2026 12:14:02,System.Runtime,Working Set (MB),Metric,273.53088
+12/09/2026 12:14:02,System.Runtime,GC Heap Size (MB),Metric,41.357952
+12/09/2026 12:14:02,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:02,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:02,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:02,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:02,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:14:02,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,28
+12/09/2026 12:14:02,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:02,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1773
+12/09/2026 12:14:02,System.Runtime,Allocation Rate (B / 1 sec),Rate,29994656
+12/09/2026 12:14:02,System.Runtime,Number of Active Timers,Metric,105
+12/09/2026 12:14:02,System.Runtime,GC Fragmentation (%),Metric,0.954906601138258
+12/09/2026 12:14:02,System.Runtime,GC Committed Bytes (MB),Metric,95.993856
+12/09/2026 12:14:02,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:14:02,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:02,System.Runtime,Time paused by GC (ms / 1 sec),Rate,16.13100000000003
+12/09/2026 12:14:02,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:02,System.Runtime,Gen 1 Size (B),Metric,5739664
+12/09/2026 12:14:02,System.Runtime,Gen 2 Size (B),Metric,14778616
+12/09/2026 12:14:02,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:02,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:14:02,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:02,System.Runtime,IL Bytes Jitted (B),Metric,3027417
+12/09/2026 12:14:02,System.Runtime,Number of Methods Jitted,Metric,39771
+12/09/2026 12:14:02,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,46.238499999999476
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.01953125
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.0234375
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.00139617919921875
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002227783203125
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.002529144287109375
+12/09/2026 12:14:03,System.Runtime,CPU Usage (%),Metric,1.8973214285714286
+12/09/2026 12:14:03,System.Runtime,Working Set (MB),Metric,273.547264
+12/09/2026 12:14:03,System.Runtime,GC Heap Size (MB),Metric,72.359496
+12/09/2026 12:14:03,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:03,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:03,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:03,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:03,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:03,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:03,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,26
+12/09/2026 12:14:03,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:03,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1843
+12/09/2026 12:14:03,System.Runtime,Allocation Rate (B / 1 sec),Rate,30815824
+12/09/2026 12:14:03,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:14:03,System.Runtime,GC Fragmentation (%),Metric,0.954906601138258
+12/09/2026 12:14:03,System.Runtime,GC Committed Bytes (MB),Metric,95.993856
+12/09/2026 12:14:03,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:03,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:03,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:03,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:03,System.Runtime,Gen 1 Size (B),Metric,5739664
+12/09/2026 12:14:03,System.Runtime,Gen 2 Size (B),Metric,14778616
+12/09/2026 12:14:03,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:03,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:14:03,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:03,System.Runtime,IL Bytes Jitted (B),Metric,3027814
+12/09/2026 12:14:03,System.Runtime,Number of Methods Jitted,Metric,39784
+12/09/2026 12:14:03,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,2.9390000000021246
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.02734375
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001461029052734375
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002532958984375
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.002567291259765625
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,99
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:04,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:04,System.Runtime,CPU Usage (%),Metric,3.6912751677852347
+12/09/2026 12:14:04,System.Runtime,Working Set (MB),Metric,272.801792
+12/09/2026 12:14:04,System.Runtime,GC Heap Size (MB),Metric,34.606984
+12/09/2026 12:14:04,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:04,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:04,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:04,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:04,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:14:04,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,33
+12/09/2026 12:14:04,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:04,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1832
+12/09/2026 12:14:04,System.Runtime,Allocation Rate (B / 1 sec),Rate,30457632
+12/09/2026 12:14:04,System.Runtime,Number of Active Timers,Metric,106
+12/09/2026 12:14:04,System.Runtime,GC Fragmentation (%),Metric,9.49290488126341
+12/09/2026 12:14:04,System.Runtime,GC Committed Bytes (MB),Metric,96.669696
+12/09/2026 12:14:04,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:04,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:04,System.Runtime,Time paused by GC (ms / 1 sec),Rate,11.621999999999957
+12/09/2026 12:14:04,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:04,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:14:04,System.Runtime,Gen 2 Size (B),Metric,15554392
+12/09/2026 12:14:04,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:04,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:14:04,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:04,System.Runtime,IL Bytes Jitted (B),Metric,3028565
+12/09/2026 12:14:04,System.Runtime,Number of Methods Jitted,Metric,39792
+12/09/2026 12:14:04,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,3.1656000000002678
+12/09/2026 12:14:05,System.Runtime,CPU Usage (%),Metric,2.593010146561443
+12/09/2026 12:14:05,System.Runtime,Working Set (MB),Metric,272.789504
+12/09/2026 12:14:05,System.Runtime,GC Heap Size (MB),Metric,64.084904
+12/09/2026 12:14:05,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:05,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:05,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:05,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:05,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:14:05,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,17
+12/09/2026 12:14:05,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:05,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1748
+12/09/2026 12:14:05,System.Runtime,Allocation Rate (B / 1 sec),Rate,29270560
+12/09/2026 12:14:05,System.Runtime,Number of Active Timers,Metric,104
+12/09/2026 12:14:05,System.Runtime,GC Fragmentation (%),Metric,9.49290488126341
+12/09/2026 12:14:05,System.Runtime,GC Committed Bytes (MB),Metric,96.669696
+12/09/2026 12:14:05,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:05,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:05,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:05,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:05,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:14:05,System.Runtime,Gen 2 Size (B),Metric,15554392
+12/09/2026 12:14:05,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:05,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,358384
+12/09/2026 12:14:05,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:05,System.Runtime,IL Bytes Jitted (B),Metric,3028606
+12/09/2026 12:14:05,System.Runtime,Number of Methods Jitted,Metric,39794
+12/09/2026 12:14:05,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,1.2868999999991502
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.029296875
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0014934539794921875
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0027008056640625
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0027923583984375
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:05,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.025390625
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0014705657958984375
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.00232696533203125
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00502777099609375
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:06,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:06,System.Runtime,CPU Usage (%),Metric,3.6343612334801763
+12/09/2026 12:14:06,System.Runtime,Working Set (MB),Metric,272.355328
+12/09/2026 12:14:06,System.Runtime,GC Heap Size (MB),Metric,33.285832
+12/09/2026 12:14:06,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:06,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:06,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:06,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:06,System.Runtime,ThreadPool Thread Count,Metric,12
+12/09/2026 12:14:06,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,22
+12/09/2026 12:14:06,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:06,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1784
+12/09/2026 12:14:06,System.Runtime,Allocation Rate (B / 1 sec),Rate,29870016
+12/09/2026 12:14:06,System.Runtime,Number of Active Timers,Metric,104
+12/09/2026 12:14:06,System.Runtime,GC Fragmentation (%),Metric,0.8646201290450605
+12/09/2026 12:14:06,System.Runtime,GC Committed Bytes (MB),Metric,96.804864
+12/09/2026 12:14:06,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:14:06,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:06,System.Runtime,Time paused by GC (ms / 1 sec),Rate,9.509000000000015
+12/09/2026 12:14:06,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:06,System.Runtime,Gen 1 Size (B),Metric,5531216
+12/09/2026 12:14:06,System.Runtime,Gen 2 Size (B),Metric,15554392
+12/09/2026 12:14:06,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:06,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,362504
+12/09/2026 12:14:06,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:06,System.Runtime,IL Bytes Jitted (B),Metric,3029031
+12/09/2026 12:14:06,System.Runtime,Number of Methods Jitted,Metric,39800
+12/09/2026 12:14:06,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,5.6899000000012165
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.015625
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.03515625
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001552581787109375
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002269744873046875
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.002552032470703125
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:07,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:07,System.Runtime,CPU Usage (%),Metric,2.0022246941045605
+12/09/2026 12:14:07,System.Runtime,Working Set (MB),Metric,272.314368
+12/09/2026 12:14:07,System.Runtime,GC Heap Size (MB),Metric,62.571624
+12/09/2026 12:14:07,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:07,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:07,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:07,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:07,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:07,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,22
+12/09/2026 12:14:07,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:07,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1729
+12/09/2026 12:14:07,System.Runtime,Allocation Rate (B / 1 sec),Rate,29092000
+12/09/2026 12:14:07,System.Runtime,Number of Active Timers,Metric,102
+12/09/2026 12:14:07,System.Runtime,GC Fragmentation (%),Metric,0.8646201290450605
+12/09/2026 12:14:07,System.Runtime,GC Committed Bytes (MB),Metric,96.804864
+12/09/2026 12:14:07,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:07,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:07,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:07,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:07,System.Runtime,Gen 1 Size (B),Metric,5531216
+12/09/2026 12:14:07,System.Runtime,Gen 2 Size (B),Metric,15554392
+12/09/2026 12:14:07,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:07,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,362504
+12/09/2026 12:14:07,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:07,System.Runtime,IL Bytes Jitted (B),Metric,3029214
+12/09/2026 12:14:07,System.Runtime,Number of Methods Jitted,Metric,39801
+12/09/2026 12:14:07,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,1.6280000000006112
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,3.76171875
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001232147216796875
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0022735595703125
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00389862060546875
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:08,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:08,System.Runtime,CPU Usage (%),Metric,2.0454545454545454
+12/09/2026 12:14:08,System.Runtime,Working Set (MB),Metric,272.371712
+12/09/2026 12:14:08,System.Runtime,GC Heap Size (MB),Metric,92.1716
+12/09/2026 12:14:08,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:08,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:08,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:08,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:08,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:08,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,21
+12/09/2026 12:14:08,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:08,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1779
+12/09/2026 12:14:08,System.Runtime,Allocation Rate (B / 1 sec),Rate,29398112
+12/09/2026 12:14:08,System.Runtime,Number of Active Timers,Metric,107
+12/09/2026 12:14:08,System.Runtime,GC Fragmentation (%),Metric,0.8646201290450605
+12/09/2026 12:14:08,System.Runtime,GC Committed Bytes (MB),Metric,96.804864
+12/09/2026 12:14:08,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:08,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:08,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:08,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:08,System.Runtime,Gen 1 Size (B),Metric,5531216
+12/09/2026 12:14:08,System.Runtime,Gen 2 Size (B),Metric,15554392
+12/09/2026 12:14:08,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:08,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,362504
+12/09/2026 12:14:08,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:08,System.Runtime,IL Bytes Jitted (B),Metric,3029214
+12/09/2026 12:14:08,System.Runtime,Number of Methods Jitted,Metric,39801
+12/09/2026 12:14:08,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,0
+12/09/2026 12:14:09,System.Runtime,CPU Usage (%),Metric,4.23634336677815
+12/09/2026 12:14:09,System.Runtime,Working Set (MB),Metric,279.666688
+12/09/2026 12:14:09,System.Runtime,GC Heap Size (MB),Metric,53.49716
+12/09/2026 12:14:09,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:09,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:09,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:09,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:09,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:09,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,24
+12/09/2026 12:14:09,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:09,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1751
+12/09/2026 12:14:09,System.Runtime,Allocation Rate (B / 1 sec),Rate,29857464
+12/09/2026 12:14:09,System.Runtime,Number of Active Timers,Metric,106
+12/09/2026 12:14:09,System.Runtime,GC Fragmentation (%),Metric,9.590107962402726
+12/09/2026 12:14:09,System.Runtime,GC Committed Bytes (MB),Metric,97.189888
+12/09/2026 12:14:09,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:09,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:09,System.Runtime,Time paused by GC (ms / 1 sec),Rate,6.865000000000009
+12/09/2026 12:14:09,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:09,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:14:09,System.Runtime,Gen 2 Size (B),Metric,16156120
+12/09/2026 12:14:09,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:09,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,366624
+12/09/2026 12:14:09,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:09,System.Runtime,IL Bytes Jitted (B),Metric,3033040
+12/09/2026 12:14:09,System.Runtime,Number of Methods Jitted,Metric,39842
+12/09/2026 12:14:09,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,81.72099999999773
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.01171875
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.017578125
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.021484375
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001369476318359375
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002803802490234375
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0087432861328125
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,100
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:09,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:10,System.Runtime,CPU Usage (%),Metric,3.794642857142857
+12/09/2026 12:14:10,System.Runtime,Working Set (MB),Metric,279.678976
+12/09/2026 12:14:10,System.Runtime,GC Heap Size (MB),Metric,82.370768
+12/09/2026 12:14:10,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:10,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:10,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:10,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:10,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:10,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,20
+12/09/2026 12:14:10,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:10,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1705
+12/09/2026 12:14:10,System.Runtime,Allocation Rate (B / 1 sec),Rate,28812472
+12/09/2026 12:14:10,System.Runtime,Number of Active Timers,Metric,106
+12/09/2026 12:14:10,System.Runtime,GC Fragmentation (%),Metric,9.590107962402726
+12/09/2026 12:14:10,System.Runtime,GC Committed Bytes (MB),Metric,97.189888
+12/09/2026 12:14:10,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:10,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:10,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:10,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:10,System.Runtime,Gen 1 Size (B),Metric,4083208
+12/09/2026 12:14:10,System.Runtime,Gen 2 Size (B),Metric,16156120
+12/09/2026 12:14:10,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:10,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,366624
+12/09/2026 12:14:10,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:10,System.Runtime,IL Bytes Jitted (B),Metric,3033935
+12/09/2026 12:14:10,System.Runtime,Number of Methods Jitted,Metric,39852
+12/09/2026 12:14:10,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,4.121299999998882
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.013671875
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.01953125
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.033203125
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.001678466796875
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.002532958984375
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.00319671630859375
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,98
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,2
+12/09/2026 12:14:10,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.015625
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.0234375
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.033203125
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,0.0014362335205078125
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,0.0014362335205078125
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items/{catalogItemId};network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,0.0014362335205078125
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,10
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:11,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:11,System.Runtime,CPU Usage (%),Metric,4.18041804180418
+12/09/2026 12:14:11,System.Runtime,Working Set (MB),Metric,279.154688
+12/09/2026 12:14:11,System.Runtime,GC Heap Size (MB),Metric,36.295536
+12/09/2026 12:14:11,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:11,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:11,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:11,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:11,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:11,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,54
+12/09/2026 12:14:11,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:11,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1395
+12/09/2026 12:14:11,System.Runtime,Allocation Rate (B / 1 sec),Rate,15290720
+12/09/2026 12:14:11,System.Runtime,Number of Active Timers,Metric,16
+12/09/2026 12:14:11,System.Runtime,GC Fragmentation (%),Metric,0.8119589453606727
+12/09/2026 12:14:11,System.Runtime,GC Committed Bytes (MB),Metric,97.390592
+12/09/2026 12:14:11,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:11,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:11,System.Runtime,Time paused by GC (ms / 1 sec),Rate,17.979000000000042
+12/09/2026 12:14:11,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:11,System.Runtime,Gen 1 Size (B),Metric,4863952
+12/09/2026 12:14:11,System.Runtime,Gen 2 Size (B),Metric,16156120
+12/09/2026 12:14:11,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:11,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,387224
+12/09/2026 12:14:11,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:11,System.Runtime,IL Bytes Jitted (B),Metric,3057129
+12/09/2026 12:14:11,System.Runtime,Number of Methods Jitted,Metric,40081
+12/09/2026 12:14:11,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,236.50240000000122
+12/09/2026 12:14:12,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=50],Metric,1.015625
+12/09/2026 12:14:12,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=95],Metric,1.017578125
+12/09/2026 12:14:12,Microsoft.AspNetCore.Hosting,http.server.request.duration (s)[http.request.method=GET;http.response.status_code=200;http.route=api/catalog-items;network.protocol.version=1.1;url.scheme=https;Percentile=99],Metric,1.017578125
+12/09/2026 12:14:12,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,0
+12/09/2026 12:14:12,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:12,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:12,System.Runtime,CPU Usage (%),Metric,0.4479283314669653
+12/09/2026 12:14:12,System.Runtime,Working Set (MB),Metric,279.16288
+12/09/2026 12:14:12,System.Runtime,GC Heap Size (MB),Metric,37.59636
+12/09/2026 12:14:12,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:12,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:12,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:12,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:12,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:12,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,7
+12/09/2026 12:14:12,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:12,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,130
+12/09/2026 12:14:12,System.Runtime,Allocation Rate (B / 1 sec),Rate,1307464
+12/09/2026 12:14:12,System.Runtime,Number of Active Timers,Metric,6
+12/09/2026 12:14:12,System.Runtime,GC Fragmentation (%),Metric,0.8119589453606727
+12/09/2026 12:14:12,System.Runtime,GC Committed Bytes (MB),Metric,97.390592
+12/09/2026 12:14:12,System.Runtime,Exception Count (Count / 1 sec),Rate,15
+12/09/2026 12:14:12,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:12,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:12,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:12,System.Runtime,Gen 1 Size (B),Metric,4863952
+12/09/2026 12:14:12,System.Runtime,Gen 2 Size (B),Metric,16156120
+12/09/2026 12:14:12,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:12,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,387224
+12/09/2026 12:14:12,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:12,System.Runtime,IL Bytes Jitted (B),Metric,3058285
+12/09/2026 12:14:12,System.Runtime,Number of Methods Jitted,Metric,40100
+12/09/2026 12:14:12,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,15.553299999999581
+12/09/2026 12:14:13,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,0
+12/09/2026 12:14:13,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:13,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:13,System.Runtime,CPU Usage (%),Metric,0
+12/09/2026 12:14:13,System.Runtime,Working Set (MB),Metric,279.16288
+12/09/2026 12:14:13,System.Runtime,GC Heap Size (MB),Metric,37.711152
+12/09/2026 12:14:13,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:13,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:13,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:13,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:13,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:13,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:13,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:13,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,1
+12/09/2026 12:14:13,System.Runtime,Allocation Rate (B / 1 sec),Rate,106544
+12/09/2026 12:14:13,System.Runtime,Number of Active Timers,Metric,6
+12/09/2026 12:14:13,System.Runtime,GC Fragmentation (%),Metric,0.8119589453606727
+12/09/2026 12:14:13,System.Runtime,GC Committed Bytes (MB),Metric,97.390592
+12/09/2026 12:14:13,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:13,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:13,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:13,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:13,System.Runtime,Gen 1 Size (B),Metric,4863952
+12/09/2026 12:14:13,System.Runtime,Gen 2 Size (B),Metric,16156120
+12/09/2026 12:14:13,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:13,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,387224
+12/09/2026 12:14:13,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:13,System.Runtime,IL Bytes Jitted (B),Metric,3058292
+12/09/2026 12:14:13,System.Runtime,Number of Methods Jitted,Metric,40101
+12/09/2026 12:14:13,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,0.17150000000037835
+12/09/2026 12:14:14,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=GET;url.scheme=https],Metric,0
+12/09/2026 12:14:14,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=POST;url.scheme=https],Metric,0
+12/09/2026 12:14:14,Microsoft.AspNetCore.Hosting,http.server.active_requests ({request})[http.request.method=PUT;url.scheme=https],Metric,0
+12/09/2026 12:14:14,System.Runtime,CPU Usage (%),Metric,0
+12/09/2026 12:14:14,System.Runtime,Working Set (MB),Metric,279.166976
+12/09/2026 12:14:14,System.Runtime,GC Heap Size (MB),Metric,37.83404
+12/09/2026 12:14:14,System.Runtime,Gen 0 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:14,System.Runtime,Gen 1 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:14,System.Runtime,Gen 2 GC Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:14,System.Runtime,Gen 0 GC Budget (MB),Metric,66
+12/09/2026 12:14:14,System.Runtime,ThreadPool Thread Count,Metric,11
+12/09/2026 12:14:14,System.Runtime,Monitor Lock Contention Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:14,System.Runtime,ThreadPool Queue Length,Metric,0
+12/09/2026 12:14:14,System.Runtime,ThreadPool Completed Work Item Count (Count / 1 sec),Rate,29
+12/09/2026 12:14:14,System.Runtime,Allocation Rate (B / 1 sec),Rate,122792
+12/09/2026 12:14:14,System.Runtime,Number of Active Timers,Metric,6
+12/09/2026 12:14:14,System.Runtime,GC Fragmentation (%),Metric,0.8119589453606727
+12/09/2026 12:14:14,System.Runtime,GC Committed Bytes (MB),Metric,97.390592
+12/09/2026 12:14:14,System.Runtime,Exception Count (Count / 1 sec),Rate,0
+12/09/2026 12:14:14,System.Runtime,% Time in GC since last GC (%),Metric,0
+12/09/2026 12:14:14,System.Runtime,Time paused by GC (ms / 1 sec),Rate,0
+12/09/2026 12:14:14,System.Runtime,Gen 0 Size (B),Metric,0
+12/09/2026 12:14:14,System.Runtime,Gen 1 Size (B),Metric,4863952
+12/09/2026 12:14:14,System.Runtime,Gen 2 Size (B),Metric,16156120
+12/09/2026 12:14:14,System.Runtime,LOH Size (B),Metric,10158832
+12/09/2026 12:14:14,System.Runtime,POH (Pinned Object Heap) Size (B),Metric,387224
+12/09/2026 12:14:14,System.Runtime,Number of Assemblies Loaded,Metric,221
+12/09/2026 12:14:14,System.Runtime,IL Bytes Jitted (B),Metric,3058548
+12/09/2026 12:14:14,System.Runtime,Number of Methods Jitted,Metric,40103
+12/09/2026 12:14:14,System.Runtime,Time spent in JIT (ms / 1 sec),Rate,8.891999999999825
