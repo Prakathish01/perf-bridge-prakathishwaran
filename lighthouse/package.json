@@ -1,0 +1,13 @@
+{
+  "name": "eshop-lighthouse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "flow": "node flow-login-basket.mjs"
+  },
+  "dependencies": {
+    "lighthouse": "^13.8.0",
+    "puppeteer": "^26.1.0"
+  }
+}

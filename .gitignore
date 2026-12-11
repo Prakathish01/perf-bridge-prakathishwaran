@@ -6,6 +6,7 @@ bin/
 obj/
 .lighthouseci/
 lighthouse/runs/
+lighthouse/node_modules/
 logs/
 
 # Third-party cloned apps

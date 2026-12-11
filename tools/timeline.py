@@ -102,8 +102,9 @@ def main():
     ax_e.set_ylim(0, max(100.0, float(jtl_10s["err_pct"].max()) * 1.15))
     peak_row = jtl_10s.loc[jtl_10s["p95_ms"].idxmax()]
     leg_loc = "upper right" if peak_row["bucket_s"] < max_s * 0.45 else "upper left"
+    px_off = -130 if peak_row["bucket_s"] > max_s * 0.78 else 8
     ax.annotate(f"Peak p95: {peak_row['p95_ms']:.0f} ms @ {peak_row['bucket_s']:.0f}s",
-                xy=(peak_row["bucket_s"], peak_row["p95_ms"]), xytext=(8, -14), textcoords="offset points",
+                xy=(peak_row["bucket_s"], peak_row["p95_ms"]), xytext=(px_off, -14), textcoords="offset points",
                 fontsize=8.2, color="#991B1B", fontweight="bold")
     h1, l1 = ax.get_legend_handles_labels()
     h2, l2 = ax_e.get_legend_handles_labels()
