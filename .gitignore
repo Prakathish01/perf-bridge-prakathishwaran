@@ -5,6 +5,7 @@ results/
 bin/
 obj/
 .lighthouseci/
+out/
 lighthouse/runs/
 lighthouse/node_modules/
 logs/

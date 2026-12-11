@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TodoApi — Task Board</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    main {
+      max-width: 720px;
+      margin: 32px auto;
+      padding: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 1.5rem;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.925rem;
+    }
+    form {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    input[type="text"] {
+      flex: 1;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    button {
+      padding: 10px 16px;
+      border: 0;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: var(--accent-hover); }
+    .status {
+      min-height: 22px;
+      margin-bottom: 12px;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      min-height: 120px;
+    }
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border-top: 1px solid var(--border);
+    }
+    li:last-child { border-bottom: 1px solid var(--border); }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: #e5e7eb;
+      color: #374151;
+    }
+    .badge.done {
+      background: #dcfce7;
+      color: #166534;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TodoApi Task Board</h1>
+    <p class="subtitle">Lightweight Todo list backed by /todoitems for CI performance and Lighthouse budgets.</p>
+
+    <form id="todo-form" aria-label="Add todo">
+      <label for="todo-name" style="position:absolute;left:-9999px;">Task name</label>
+      <input id="todo-name" type="text" placeholder="Add a new task..." required />
+      <button type="submit">Add</button>
+    </form>
+
+    <div id="status" class="status" role="status">Loading tasks...</div>
+    <ul id="todo-list"></ul>
+  </main>
+
+  <script>
+    const statusEl = document.getElementById('status');
+    const listEl = document.getElementById('todo-list');
+    const formEl = document.getElementById('todo-form');
+    const inputEl = document.getElementById('todo-name');
+
+    async function loadTodos() {
+      const start = performance.now();
+      try {
+        const res = await fetch('/todoitems', { headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const items = await res.json();
+        listEl.replaceChildren();
+
+        if (items.length === 0) {
+          const empty = document.createElement('li');
+          empty.textContent = 'No todo items yet.';
+          listEl.appendChild(empty);
+        } else {
+          for (const item of items.slice(0, 50)) {
+            const li = document.createElement('li');
+            const title = document.createElement('span');
+            title.textContent = item.name || '(untitled)';
+            const badge = document.createElement('span');
+            badge.className = item.isComplete ? 'badge done' : 'badge';
+            badge.textContent = item.isComplete ? 'Done' : 'Open';
+            li.append(title, badge);
+            listEl.appendChild(li);
+          }
+        }
+        const elapsed = Math.round(performance.now() - start);
+        statusEl.textContent = `Loaded ${items.length} item(s) in ${elapsed} ms.`;
+      } catch (err) {
+        statusEl.textContent = `Failed to load tasks: ${err.message}`;
+      }
+    }
+
+    formEl.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = inputEl.value.trim();
+      if (!name) return;
+      inputEl.value = '';
+      await fetch('/todoitems', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, isComplete: false })
+      });
+      await loadTodos();
+    });
+
+    loadTodos();
+  </script>
+</body>
+</html>

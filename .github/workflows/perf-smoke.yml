@@ -1,0 +1,57 @@
+name: perf-smoke
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      P95_MAX_MS: "250"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Publish and start TodoApi (Release, Production)
+        run: |
+          dotnet publish apps/TodoApi -c Release -o out
+          ASPNETCORE_ENVIRONMENT=Production ASPNETCORE_URLS=http://localhost:5000 nohup dotnet out/TodoApi.dll > api.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:5000/todoitems && break
+            sleep 2
+          done
+          curl -sf http://localhost:5000/ > /dev/null
+      - name: Install JMeter 5.6.3
+        run: curl -sSL https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz | tar xz
+      - name: 2-minute smoke test
+        run: |
+          mkdir -p results
+          apache-jmeter-5.6.3/bin/jmeter -n -t scripts/todo-smoke.jmx -Jhost=localhost -Jport=5000 \
+            -Jusers=10 -Jduration=120 -l results/smoke.jtl -e -o results/smoke-report
+      - name: p95 gate
+        run: |
+          pip install pandas
+          python tools/analyze_jtl.py results/smoke.jtl --skip-seconds 15 --max-p95 "$P95_MAX_MS"
+      - name: Lighthouse budget
+        run: npx @lhci/cli autorun --config=lighthouserc.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perf-smoke-report
+          path: |
+            results/smoke-report
+            .lighthouseci
+            api.log
