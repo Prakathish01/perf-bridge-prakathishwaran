@@ -35,12 +35,25 @@ def summarize_counters(paths):
         sr = c[c["Provider"].astype(str).str.contains("System.Runtime", na=False)]
         piv = sr.pivot_table(index="Timestamp", columns="Counter Name", values="Mean/Increment", aggfunc="mean")
         cpu = pick_col(piv, ["cpu-usage", "cpu usage (%)"])
+        if cpu.empty:
+            uc = pick_col(piv, ["dotnet.process.cpu.time (s / 2 sec)[cpu.mode=user]"])
+            sc = pick_col(piv, ["dotnet.process.cpu.time (s / 2 sec)[cpu.mode=system]"])
+            cores = pick_col(piv, ["dotnet.process.cpu.count ({cpu})"])
+            n_cores = float(cores.iloc[0]) if not cores.empty else 1.0
+            if not uc.empty:
+                cpu = ((uc.add(sc, fill_value=0)) / (2.0 * n_cores)) * 100.0
         if not cpu.empty:
             cpus.append(float(cpu.mean()))
-        q = pick_col(piv, ["threadpool-queue-length", "threadpool queue length"])
+
+        q = pick_col(piv, ["threadpool-queue-length", "threadpool queue length", "dotnet.thread_pool.queue.length"])
         if not q.empty:
             queues.append(float(q.max()))
+
         h = pick_col(piv, ["gc-heap-size", "gc heap size (mb)"])
+        if h.empty:
+            committed = pick_col(piv, ["dotnet.gc.last_collection.memory.committed_size (by)"])
+            if not committed.empty:
+                h = committed / (1024.0 * 1024.0)
         if not h.empty:
             heaps.append(float(h.max()))
     return {
