@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      P95_MAX_MS: "250"
+      P95_MAX_MS: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
@@ -46,6 +46,7 @@ jobs:
           pip install pandas
           python tools/analyze_jtl.py results/smoke.jtl --skip-seconds 15 --max-p95 "$P95_MAX_MS"
       - name: Lighthouse budget
+        if: always()
         run: npx @lhci/cli autorun --config=lighthouserc.json
       - uses: actions/upload-artifact@v4
         if: always()
